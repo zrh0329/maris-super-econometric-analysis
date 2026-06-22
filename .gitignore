@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+output*/
+output_*/
+*.png
+.DS_Store
